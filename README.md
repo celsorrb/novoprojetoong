@@ -12,3 +12,16 @@ Este projeto é um site institucional para uma ONG fictícia, desenvolvido como 
 - SEO básico e Open Graph para redes sociais
 
 ## 📁 Estrutura de Pastas
+
+/
+├── css/
+│ └── style.css
+├── img/
+│ └── (imagens do site)
+├── js/
+│ └── script.js
+├── index.html
+├── projetos.html
+├── cadastro.html
+├── LICENSE
+└── README.md
